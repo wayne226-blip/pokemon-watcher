@@ -13,6 +13,7 @@ settings:
   cooldown_minutes: 30
   buy_now_cooldown_minutes: 5   # restock after a sell-out alerts again after this
   error_threshold: 5
+  error_alert_hours: 12         # one "used Protect!" per product per 12 h, even if the block comes and goes (30 Nov)
   over_price_tolerance: 1000   # no limit (26 Oct): every price alerts, with "£X over shop price"
   not_seen_fallback_runs: 12
   sold_out_again_hours: 24
@@ -29,6 +30,9 @@ alarm:
     - tc-30th-etb
     - tgc-30th-etb
     - mm-30th-etb
+    - tc-upc-day      # 30th Ultra-Premium Collections (30 Nov): Wayne wants the box set too.
+    - tc-upc-night    #   No 30th UPC at Zatu or TGC yet; Magic Madhouse has Night only (Day page 404s)
+    - mm-30th-upc-night
     - tc-ff-etb       # Flowing Fists ETB (20 Nov). Delta Reign ETB dropped: Wayne bought one at TGC 20 Nov
     - mm-ff-etb       # Flowing Fists ETB at Magic Madhouse (27 Nov)
 
