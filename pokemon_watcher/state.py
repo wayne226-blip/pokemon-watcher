@@ -140,7 +140,9 @@ def decide(
         new.consecutive_errors = prev.consecutive_errors + 1
         # Exactly once per streak: a shop blocked all night is one alert, not
         # one every cooldown window. A good read resets the streak.
-        if new.consecutive_errors == settings.error_threshold:
+        last_error_alert = _parse(prev.last_alerts.get(AlertKind.SCRAPER_ERROR.value))
+        quiet = last_error_alert is not None and now - last_error_alert < timedelta(hours=settings.error_alert_hours)
+        if new.consecutive_errors == settings.error_threshold and not quiet:
             return _fire(
                 new,
                 Alert(

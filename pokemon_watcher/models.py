@@ -87,6 +87,9 @@ class Settings:
     # that a restock wave after a sell-out gets its own alert.
     buy_now_cooldown_minutes: int = 5
     error_threshold: int = 5
+    # A block that comes and goes (one good read resets the streak) would alert
+    # on every new streak; one "used Protect!" per product per this many hours.
+    error_alert_hours: int = 12
     over_price_tolerance: float = 0.25
     not_seen_fallback_runs: int = 12
     sold_out_again_hours: int = 24

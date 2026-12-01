@@ -265,11 +265,24 @@ def test_new_error_streak_alerts_again():
     for i in range(5):
         state, _ = decide(state, res(Status.ERROR, error="x"), ETB, SETTINGS, NOW + timedelta(minutes=i))
     state, _ = decide(state, res(Status.UNAVAILABLE, 0.0), ETB, SETTINGS, NOW + timedelta(minutes=6))
-    later = NOW + timedelta(hours=3)
+    later = NOW + timedelta(hours=13)
     alerts = []
     for i in range(5):
         at = later + timedelta(minutes=i)
         state, alert = decide(state, res(Status.ERROR, at=at, error="x"), ETB, SETTINGS, at)
+        alerts.append(alert)
+    assert [a.kind for a in alerts if a] == [AlertKind.SCRAPER_ERROR]
+
+
+def test_flapping_block_alerts_once_per_error_window():
+    # Zatu 29-30 Nov 2026: collections 429 most runs, one good read now and then
+    # reset the streak, and "used Protect!" fired ~30 times in a day. A block that
+    # comes and goes is one alert per error_alert_hours.
+    state, alerts = st(), []
+    for i in range(144):  # 12 hours of 5-minute runs, every 6th read good
+        at = NOW + timedelta(minutes=5 * i)
+        result = res(Status.UNAVAILABLE, 0.0, at=at) if i % 6 == 5 else res(Status.ERROR, at=at, error="HTTP 429")
+        state, alert = decide(state, result, ETB, SETTINGS, at)
         alerts.append(alert)
     assert [a.kind for a in alerts if a] == [AlertKind.SCRAPER_ERROR]
 
