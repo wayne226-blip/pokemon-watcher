@@ -21,7 +21,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 0.0,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "tc-dr-box": {
@@ -32,7 +32,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 0.0,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "tc-dr-halfbox": {
@@ -43,7 +43,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 0.0,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "tc-dr-pack": {
@@ -58,7 +58,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 6.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-11-18T20:05:31.100627+00:00"
     },
     "tc-dr-blister-seel": {
@@ -69,7 +69,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 0.0,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "tc-dr-blister-delphox": {
@@ -80,7 +80,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 0.0,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "tc-dr-blister-ampharos": {
@@ -91,7 +91,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 0.0,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "tc-dr-blister-spritzee": {
@@ -102,7 +102,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 0.0,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "tc-upc-day": {
@@ -113,7 +113,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 0.0,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "tc-upc-night": {
@@ -124,7 +124,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 0.0,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "mm-dr-etb": {
@@ -148,7 +148,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 164.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-08T14:35:31.321375+00:00"
     },
     "mm-dr-pack": {
@@ -162,7 +162,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 4.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-08T14:30:56.635152+00:00"
     },
     "tc-30th-etb": {
@@ -173,7 +173,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 109.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "zatu-30th-etb": {
@@ -188,7 +188,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 129.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-10T18:50:42.352412+00:00"
     },
     "totalcards-pokemon-30th-celebration-booster-pack": {
@@ -200,10 +200,10 @@
         "SCRAPER_ERROR": "2026-11-30T12:55:43.830972+00:00",
         "SOLD_OUT_AGAIN": "2026-11-19T17:40:43.506906+00:00"
       },
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "consecutive_not_seen": 0,
       "last_price": 11.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-09T21:05:33.389009+00:00"
     },
     "totalcards-pokemon-30th-celebration-poster-collection": {
@@ -215,10 +215,10 @@
         "BUY_NOW": "2026-12-01T00:55:31.641080+00:00",
         "SOLD_OUT_AGAIN": "2026-12-01T12:50:38.240731+00:00"
       },
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "consecutive_not_seen": 0,
       "last_price": 24.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-01T00:55:31.641080+00:00"
     },
     "totalcards-pokemon-30th-celebration-binder-collection": {
@@ -228,10 +228,10 @@
       "last_alerts": {
         "SCRAPER_ERROR": "2026-11-30T12:55:43.830972+00:00"
       },
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "consecutive_not_seen": 0,
       "last_price": 79.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "totalcards-pokemon-30th-celebration-tin-sylveon-ex": {
@@ -242,10 +242,10 @@
         "PRICED": "2026-10-30T06:55:31.453154+00:00",
         "SCRAPER_ERROR": "2026-11-30T12:55:43.830972+00:00"
       },
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "consecutive_not_seen": 0,
       "last_price": 39.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "totalcards-pokemon-30th-celebration-tin-greninja-ex": {
@@ -256,10 +256,10 @@
         "SCRAPER_ERROR": "2026-11-30T12:55:43.830972+00:00",
         "PRICED": "2026-12-11T15:10:42.694207+00:00"
       },
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "consecutive_not_seen": 0,
       "last_price": 39.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "totalcards-pokemon-30th-celebration-2-pack-blister": {
@@ -270,10 +270,10 @@
         "SCRAPER_ERROR": "2026-11-30T12:55:43.830972+00:00",
         "PRICED": "2026-11-17T14:45:39.749456+00:00"
       },
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "consecutive_not_seen": 0,
       "last_price": 9.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "totalcards-pokemon-30th-celebration-mini-tin-night-zapdos": {
@@ -283,10 +283,10 @@
       "last_alerts": {
         "SCRAPER_ERROR": "2026-11-30T12:55:43.830972+00:00"
       },
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "consecutive_not_seen": 0,
       "last_price": 18.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "totalcards-pokemon-30th-celebration-mini-tin-night-umbreon": {
@@ -296,10 +296,10 @@
       "last_alerts": {
         "SCRAPER_ERROR": "2026-11-30T12:55:43.830972+00:00"
       },
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "consecutive_not_seen": 0,
       "last_price": 18.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "totalcards-pokemon-30th-celebration-mini-tin-night-pikachu": {
@@ -309,10 +309,10 @@
       "last_alerts": {
         "SCRAPER_ERROR": "2026-11-30T12:55:43.830972+00:00"
       },
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "consecutive_not_seen": 0,
       "last_price": 18.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "totalcards-pokemon-30th-celebration-mini-tin-mewtwo": {
@@ -322,10 +322,10 @@
       "last_alerts": {
         "SCRAPER_ERROR": "2026-11-30T12:55:43.830972+00:00"
       },
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "consecutive_not_seen": 0,
       "last_price": 18.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "totalcards-pokemon-30th-celebration-mini-tin-greninja": {
@@ -335,10 +335,10 @@
       "last_alerts": {
         "SCRAPER_ERROR": "2026-11-30T12:55:43.830972+00:00"
       },
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "consecutive_not_seen": 0,
       "last_price": 18.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "totalcards-pokemon-30th-celebration-mini-tin-pikachu": {
@@ -348,10 +348,10 @@
       "last_alerts": {
         "SCRAPER_ERROR": "2026-11-30T12:55:43.830972+00:00"
       },
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "consecutive_not_seen": 0,
       "last_price": 18.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "totalcards-pokemon-30th-celebration-mini-tin-moltres": {
@@ -361,10 +361,10 @@
       "last_alerts": {
         "SCRAPER_ERROR": "2026-11-30T12:55:43.830972+00:00"
       },
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "consecutive_not_seen": 0,
       "last_price": 18.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "totalcards-pokemon-30th-celebration-mini-tin-mew": {
@@ -374,10 +374,10 @@
       "last_alerts": {
         "SCRAPER_ERROR": "2026-11-30T12:55:43.830972+00:00"
       },
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "consecutive_not_seen": 0,
       "last_price": 18.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "totalcards-pokemon-30th-celebration-mini-tin-espeon": {
@@ -387,10 +387,10 @@
       "last_alerts": {
         "SCRAPER_ERROR": "2026-11-30T12:55:43.830972+00:00"
       },
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "consecutive_not_seen": 0,
       "last_price": 18.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "totalcards-pokemon-30th-celebration-mini-tin-lapras": {
@@ -400,10 +400,10 @@
       "last_alerts": {
         "SCRAPER_ERROR": "2026-11-30T12:55:43.830972+00:00"
       },
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "consecutive_not_seen": 0,
       "last_price": 18.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "totalcards-pokemon-30th-celebration-tech-sticker-collection-lucario": {
@@ -413,10 +413,10 @@
       "last_alerts": {
         "SCRAPER_ERROR": "2026-11-30T12:55:43.830972+00:00"
       },
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "consecutive_not_seen": 0,
       "last_price": 24.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "totalcards-pokemon-30th-celebration-tech-sticker-collection-alolan-exeggutor": {
@@ -426,10 +426,10 @@
       "last_alerts": {
         "SCRAPER_ERROR": "2026-11-30T12:55:43.830972+00:00"
       },
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "consecutive_not_seen": 0,
       "last_price": 24.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "totalcards-pokemon-30th-celebration-sylveon-ex-box": {
@@ -440,10 +440,10 @@
         "SCRAPER_ERROR": "2026-11-30T12:55:43.830972+00:00",
         "PRICED": "2026-12-05T09:15:38.444152+00:00"
       },
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "consecutive_not_seen": 0,
       "last_price": 34.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "totalcards-pokemon-30th-celebration-knock-out-collection": {
@@ -453,10 +453,10 @@
       "last_alerts": {
         "SCRAPER_ERROR": "2026-11-30T12:55:43.830972+00:00"
       },
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "consecutive_not_seen": 0,
       "last_price": null,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "totalcards-pokemon-30th-celebration-greninja-ex-box": {
@@ -467,10 +467,10 @@
         "SCRAPER_ERROR": "2026-11-30T12:55:43.830972+00:00",
         "PRICED": "2026-11-27T03:35:30.785884+00:00"
       },
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "consecutive_not_seen": 0,
       "last_price": 34.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "totalcards-pokemon-30th-celebration-figure-collection-mewtwo": {
@@ -481,10 +481,10 @@
         "SCRAPER_ERROR": "2026-11-30T12:55:43.830972+00:00",
         "PRICED": "2026-11-27T03:35:30.785884+00:00"
       },
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "consecutive_not_seen": 0,
       "last_price": 54.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "totalcards-pokemon-30th-celebration-figure-collection-mew": {
@@ -495,10 +495,10 @@
         "SCRAPER_ERROR": "2026-11-30T12:55:43.830972+00:00",
         "PRICED": "2026-11-20T21:30:57.384916+00:00"
       },
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "consecutive_not_seen": 0,
       "last_price": 54.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "totalcards-pokemon-30th-celebration-ditto-premium-collection": {
@@ -511,10 +511,10 @@
         "BUY_NOW": "2026-12-01T18:35:29.888548+00:00",
         "SOLD_OUT_AGAIN": "2026-12-01T18:40:40.423884+00:00"
       },
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "consecutive_not_seen": 0,
       "last_price": 59.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-01T18:35:29.888548+00:00"
     },
     "totalcards-pokemon-30th-celebration-booster-bundle": {
@@ -524,10 +524,10 @@
       "last_alerts": {
         "SCRAPER_ERROR": "2026-11-30T12:55:43.830972+00:00"
       },
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "consecutive_not_seen": 0,
       "last_price": null,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "totalcards-pokemon-30th-celebration-30th-celebration-battle-deck-umbreon-ex": {
@@ -537,10 +537,10 @@
       "last_alerts": {
         "SCRAPER_ERROR": "2026-11-30T12:55:43.830972+00:00"
       },
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "consecutive_not_seen": 0,
       "last_price": 24.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "totalcards-pokemon-30th-celebration-30th-celebration-battle-deck-espeon-ex": {
@@ -550,10 +550,10 @@
       "last_alerts": {
         "SCRAPER_ERROR": "2026-11-30T12:55:43.830972+00:00"
       },
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "consecutive_not_seen": 0,
       "last_price": 24.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "totalcards-pokemon-30th-celebration-binder": {
@@ -564,10 +564,10 @@
         "SCRAPER_ERROR": "2026-11-30T12:55:43.830972+00:00",
         "BUY_NOW": "2026-12-11T10:01:06.641169+00:00"
       },
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "consecutive_not_seen": 0,
       "last_price": 14.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-11T10:01:06.641169+00:00"
     },
     "mm-30th-etb": {
@@ -578,7 +578,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 49.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "zatu-dr-etb": {
@@ -603,7 +603,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 199.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-02T16:30:55.981719+00:00"
     },
     "zatu-dr-bundle": {
@@ -617,7 +617,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 39.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-04T10:15:41.264680+00:00"
     },
     "tgc-dr-etb": {
@@ -645,7 +645,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 159.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-10T10:05:35.262931+00:00"
     },
     "tgc-dr-bundle": {
@@ -659,7 +659,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 32.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-10T10:05:35.262931+00:00"
     },
     "tgc-dr-blister": {
@@ -672,7 +672,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 19.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-04T14:55:31.996170+00:00"
     },
     "tgc-dr-checklane": {
@@ -686,7 +686,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 6.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-11-29T17:35:29.322337+00:00"
     },
     "tgc-30th-etb": {
@@ -695,9 +695,9 @@
       "last_change": "2026-10-24T11:32:51.757355+00:00",
       "last_alerts": {},
       "consecutive_errors": 0,
-      "consecutive_not_seen": 1147,
+      "consecutive_not_seen": 1148,
       "last_price": 49.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "tgc-30th-exbox-greninja": {
@@ -708,9 +708,9 @@
         "BUY_NOW": "2026-11-28T09:25:31.411778+00:00"
       },
       "consecutive_errors": 0,
-      "consecutive_not_seen": 359,
+      "consecutive_not_seen": 360,
       "last_price": 34.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-11-28T09:25:31.411778+00:00"
     },
     "tgc-30th-exbox-sylveon": {
@@ -721,9 +721,9 @@
         "BUY_NOW": "2026-12-02T13:55:38.759960+00:00"
       },
       "consecutive_errors": 0,
-      "consecutive_not_seen": 1147,
+      "consecutive_not_seen": 1148,
       "last_price": 34.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-02T13:55:38.759960+00:00"
     },
     "tgc-30th-tin-pikachu-toxtricity": {
@@ -736,7 +736,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 16.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-04T15:35:31.289955+00:00"
     },
     "tgc-30th-tin-pikachu-vivillon": {
@@ -750,7 +750,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 16.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-04T15:35:31.289955+00:00"
     },
     "tgc-30th-tin-zapdos-hisuian-zorua": {
@@ -764,7 +764,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 16.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-04T15:35:31.289955+00:00"
     },
     "tgc-30th-tin-mewtwo-scraggy": {
@@ -778,7 +778,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 16.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-04T15:40:40.738415+00:00"
     },
     "tgc-30th-tin-moltres-articuno": {
@@ -792,7 +792,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 16.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-04T15:35:31.289955+00:00"
     },
     "tgc-30th-tin-greninja-illumise": {
@@ -806,7 +806,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 16.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-04T15:35:31.289955+00:00"
     },
     "tgc-30th-tin-espeon-meowth": {
@@ -820,7 +820,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 16.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-04T15:35:31.289955+00:00"
     },
     "tgc-30th-tin-umbreon-alolan-meowth": {
@@ -833,7 +833,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 16.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-04T15:35:31.289955+00:00"
     },
     "tgc-30th-tin-lapras-drifloon-maushold": {
@@ -847,7 +847,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 16.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-04T15:35:31.289955+00:00"
     },
     "totalcards-pokemon-30th-celebration-mini-tin-online-code-card": {
@@ -858,10 +858,10 @@
         "SCRAPER_ERROR": "2026-11-30T12:55:43.830972+00:00",
         "BUY_NOW": "2026-11-12T15:01:07.676738+00:00"
       },
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "consecutive_not_seen": 0,
       "last_price": 0.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-11-12T15:01:07.676738+00:00"
     },
     "tgc-30th-binder": {
@@ -873,9 +873,9 @@
         "SOLD_OUT_AGAIN": "2026-12-06T23:30:54.409479+00:00"
       },
       "consecutive_errors": 0,
-      "consecutive_not_seen": 1144,
+      "consecutive_not_seen": 1145,
       "last_price": 49.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-06T23:25:42.621115+00:00"
     },
     "tgc-30th-poster": {
@@ -888,7 +888,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 24.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-06T21:10:36.570444+00:00"
     },
     "tgc-30th-extin-greninja": {
@@ -899,9 +899,9 @@
         "BUY_NOW": "2026-12-07T09:35:37.418889+00:00"
       },
       "consecutive_errors": 0,
-      "consecutive_not_seen": 654,
+      "consecutive_not_seen": 655,
       "last_price": 34.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-07T09:35:37.418889+00:00"
     },
     "tgc-30th-extin-sylveon": {
@@ -912,9 +912,9 @@
         "BUY_NOW": "2026-12-08T14:25:33.968226+00:00"
       },
       "consecutive_errors": 0,
-      "consecutive_not_seen": 893,
+      "consecutive_not_seen": 894,
       "last_price": 34.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-08T14:25:33.968226+00:00"
     },
     "mm-dr-bundle": {
@@ -928,7 +928,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 38.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-07T09:25:38.105659+00:00"
     },
     "mm-dr-blister-seel": {
@@ -942,7 +942,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 21.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-09T09:05:30.842538+00:00"
     },
     "mm-30th-binder": {
@@ -953,7 +953,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 37.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "mm-30th-poster": {
@@ -964,7 +964,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 19.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "mm-30th-tin-sylveon": {
@@ -975,7 +975,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 21.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "mm-30th-tin-greninja": {
@@ -986,7 +986,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 21.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "mm-30th-exbox-sylveon": {
@@ -997,7 +997,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 21.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "mm-30th-exbox-greninja": {
@@ -1008,7 +1008,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 21.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "mm-30th-blister-eevee": {
@@ -1019,7 +1019,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 9.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "zatu-pokemon-tcg-mega-evolution-phantasmal-flames-booster-box": {
@@ -1032,7 +1032,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 359.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "zatu-pokemon-tcg-mega-evolution-chaos-rising-booster-box": {
@@ -1046,7 +1046,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 199.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-02T13:10:39.521855+00:00"
     },
     "zatu-pokemon-tcg-scarlet-violet-mega-evolution-booster-box": {
@@ -1060,7 +1060,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 251.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-02T13:45:40.817430+00:00"
     },
     "zatu-pokemon-tcg-mega-evolution-perfect-order-booster-box": {
@@ -1074,7 +1074,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 199.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-02T13:30:52.693489+00:00"
     },
     "zatu-pokemon-tcg-mega-evolution-phantasmal-flames-booster-pack": {
@@ -1087,7 +1087,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 4.29,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "zatu-pokemon-tcg-scarlet-violet-mega-evolution-booster-pack": {
@@ -1100,7 +1100,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 4.29,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "zatu-pokemon-tcg-mega-evolution-chaos-rising-booster-pack": {
@@ -1115,7 +1115,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 7.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-07T13:30:55.821197+00:00"
     },
     "zatu-pokemon-tcg-mega-evolution-perfect-order-booster-pack": {
@@ -1128,7 +1128,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 7.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "zatu-pokemon-tcg-mega-evolution-ascended-heroes-booster-pack": {
@@ -1142,7 +1142,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 14.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-07T13:30:55.821197+00:00"
     },
     "zatu-pokemon-tcg-mega-evolution-delta-reign-booster-pack": {
@@ -1157,7 +1157,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 3.59,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-09T19:01:18.389227+00:00"
     },
     "zatu-pokemon-tcg-mega-venusaur-ex-premium-collection": {
@@ -1172,7 +1172,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 59.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-02T15:35:32.641679+00:00"
     },
     "zatu-pokemon-tcg-mega-charizard-ultra-premium-collection": {
@@ -1186,7 +1186,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 219.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-02T15:50:47.521145+00:00"
     },
     "zatu-pokemon-tcg-mega-evolution-ascended-heroes-2-pack-blister-erika": {
@@ -1200,7 +1200,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 24.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-02T14:30:55.940988+00:00"
     },
     "zatu-pokemon-tcg-mega-evolution-ascended-heroes-2-pack-blister-larry": {
@@ -1214,7 +1214,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 24.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-02T14:30:55.940988+00:00"
     },
     "zatu-pokemon-tcg-mega-evolution-ascended-heroes-booster-bundle": {
@@ -1227,7 +1227,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 79.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "zatu-pokemon-tcg-mega-evolution-chaos-rising-booster-bundle": {
@@ -1240,7 +1240,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 39.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "zatu-pokemon-tcg-mega-evolution-ascended-heroes-premium-poster-collection-mega-lucario": {
@@ -1253,7 +1253,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 49.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "zatu-pokemon-tcg-mega-evolution-ascended-heroes-premium-poster-collection-mega-gardevoir": {
@@ -1266,7 +1266,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 49.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "zatu-pokemon-tcg-mega-kangaskhan-ex-box": {
@@ -1281,7 +1281,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 29.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-02T13:45:40.817430+00:00"
     },
     "zatu-pokemon-tcg-mega-evolution-chaos-rising-3-pack": {
@@ -1295,7 +1295,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 29.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-02T14:50:38.671144+00:00"
     },
     "zatu-pokemon-tcg-mega-evolution-phantasmal-flames-triple-blister-sneasel": {
@@ -1308,7 +1308,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 21.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "zatu-pokemon-tcg-scarlet-violet-mega-evolution-triple-blister-psyduck": {
@@ -1321,7 +1321,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 13.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "zatu-pokemon-tcg-scarlet-violet-mega-evolution-triple-blister-golduck": {
@@ -1334,7 +1334,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 13.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "zatu-pokemon-tcg-mega-lucario-ex-figure-collection": {
@@ -1347,7 +1347,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 29.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "zatu-pokemon-tcg-mega-evolution-phantasmal-flames-premium-checklane-hydrapple": {
@@ -1360,7 +1360,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 6.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "zatu-pokemon-tcg-mega-evolution-phantasmal-flames-premium-checklane-blaziken": {
@@ -1373,7 +1373,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 6.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "zatu-pokemon-tcg-scarlet-violet-mega-evolution-triple-blister-2-set": {
@@ -1386,7 +1386,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 62.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "zatu-pokemon-tcg-mega-evolution-ascended-heroes-mega-meganium-ex-box": {
@@ -1399,7 +1399,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 21.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "zatu-pokemon-tcg-mega-evolution-delta-reign-premium-checklane-blister-ampharos": {
@@ -1412,7 +1412,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 6.15,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "zatu-pokemon-tcg-mega-evolution-delta-reign-premium-checklane-blister-delphox": {
@@ -1425,7 +1425,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 6.15,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "zatu-pokemon-tcg-mega-evolution-delta-reign-3-pack-blister-seel": {
@@ -1438,7 +1438,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 13.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "zatu-pokemon-tcg-mega-evolution-2-pack-blister-zarude": {
@@ -1451,7 +1451,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 9.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "zatu-pokemon-tcg-mega-evolution-pitch-black-prerelease-kit": {
@@ -1464,7 +1464,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 20.0,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "zatu-pokemon-tcg-mega-evolution-chaos-rising-premium-checklane-pawmot": {
@@ -1478,7 +1478,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 8.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-02T14:01:10.446686+00:00"
     },
     "zatu-pokemon-tcg-mega-evolution-chaos-rising-premium-checklane-flygon": {
@@ -1492,7 +1492,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 8.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-02T14:01:10.446686+00:00"
     },
     "zatu-pokemon-tcg-mega-zygarde-ex-premium-collection": {
@@ -1505,7 +1505,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 39.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "zatu-pokemon-tcg-mega-evolution-perfect-order-premium-checklane-meganium": {
@@ -1519,7 +1519,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 8.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-02T13:30:52.693489+00:00"
     },
     "zatu-pokemon-tcg-mega-evolution-perfect-order-premium-checklane-cinderace": {
@@ -1533,7 +1533,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 8.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-02T13:30:52.693489+00:00"
     },
     "zatu-pokemon-tcg-mega-evolution-ascended-heroes-mega-feraligatr-ex-box": {
@@ -1546,7 +1546,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 21.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "zatu-pokemon-tcg-lumiose-city-mini-tin-meganium": {
@@ -1557,10 +1557,10 @@
         "BUY_NOW": "2026-11-19T16:45:38.134352+00:00",
         "SCRAPER_ERROR": "2026-12-01T00:40:39.527764+00:00"
       },
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "consecutive_not_seen": 0,
       "last_price": 13.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-11-19T16:45:38.134352+00:00"
     },
     "zatu-pokemon-tcg-lumiose-city-mini-tin-embroar": {
@@ -1571,10 +1571,10 @@
         "BUY_NOW": "2026-11-20T08:25:28.549505+00:00",
         "SCRAPER_ERROR": "2026-12-01T00:40:39.527764+00:00"
       },
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "consecutive_not_seen": 0,
       "last_price": 13.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-11-20T08:25:28.549505+00:00"
     },
     "zatu-pokemon-tcg-lumiose-city-mini-tin-feraligatr": {
@@ -1585,10 +1585,10 @@
         "BUY_NOW": "2026-11-20T08:15:37.036602+00:00",
         "SCRAPER_ERROR": "2026-12-01T00:40:39.527764+00:00"
       },
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "consecutive_not_seen": 0,
       "last_price": 13.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-11-20T08:15:37.036602+00:00"
     },
     "zatu-pokemon-tcg-lumiose-city-mini-tin-salamance": {
@@ -1599,10 +1599,10 @@
         "BUY_NOW": "2026-11-20T08:25:28.549505+00:00",
         "SCRAPER_ERROR": "2026-12-01T00:40:39.527764+00:00"
       },
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "consecutive_not_seen": 0,
       "last_price": 13.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-11-20T08:25:28.549505+00:00"
     },
     "zatu-pokemon-tcg-lumiose-city-mini-tin-gallade": {
@@ -1613,10 +1613,10 @@
         "BUY_NOW": "2026-11-20T08:25:28.549505+00:00",
         "SCRAPER_ERROR": "2026-12-01T00:40:39.527764+00:00"
       },
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "consecutive_not_seen": 0,
       "last_price": 13.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-11-20T08:25:28.549505+00:00"
     },
     "zatu-fftcg-dissidia-2023": {
@@ -1627,7 +1627,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 38.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "tgc-30th-battle-deck": {
@@ -1639,9 +1639,9 @@
         "SOLD_OUT_AGAIN": "2026-11-17T16:25:31.555906+00:00"
       },
       "consecutive_errors": 0,
-      "consecutive_not_seen": 1395,
+      "consecutive_not_seen": 1396,
       "last_price": 20.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-11-17T16:15:40.587663+00:00"
     },
     "zatu-pokemon-tcg-30th-celebration-mini-tin-lapras": {
@@ -1655,7 +1655,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 21.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-11-17T12:01:04.794917+00:00"
     },
     "zatu-pokemon-tcg-30th-celebration-mini-tin-mew": {
@@ -1669,7 +1669,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 21.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-11-17T11:50:42.245823+00:00"
     },
     "zatu-pokemon-tcg-30th-celebration-mini-tin-espeon": {
@@ -1683,7 +1683,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 21.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-11-17T12:01:04.794917+00:00"
     },
     "zatu-pokemon-tcg-30th-celebration-mini-tin-vivillon": {
@@ -1697,7 +1697,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 21.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-11-17T12:01:04.794917+00:00"
     },
     "zatu-pokemon-tcg-30th-celebration-mini-tin-pikachu": {
@@ -1711,7 +1711,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 21.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-11-17T12:01:04.794917+00:00"
     },
     "zatu-pokemon-tcg-30th-celebration-mini-tin-zapdos": {
@@ -1725,7 +1725,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 21.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-11-17T11:50:42.245823+00:00"
     },
     "zatu-pokemon-tcg-30th-celebration-mini-tin-mewtwo": {
@@ -1739,7 +1739,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 21.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-11-17T12:01:04.794917+00:00"
     },
     "zatu-pokemon-tcg-30th-celebration-mini-tin-umbreon": {
@@ -1753,7 +1753,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 21.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-11-17T11:50:42.245823+00:00"
     },
     "zatu-pokemon-tcg-30th-celebration-mini-tin-greninja": {
@@ -1768,7 +1768,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 21.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-11-17T12:01:04.794917+00:00"
     },
     "zatu-pokemon-tcg-30th-celebration-mini-tin-moltres": {
@@ -1782,7 +1782,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 21.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-11-17T12:01:04.794917+00:00"
     },
     "zatu-pokemon-tcg-30th-celebration-sylveon-ex-tin": {
@@ -1796,7 +1796,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 39.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-11-18T14:55:32.031256+00:00"
     },
     "zatu-pokemon-tcg-30th-celebration-poster-collection": {
@@ -1810,7 +1810,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 29.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-10-28T15:30:50.796333+00:00"
     },
     "zatu-pokemon-tcg-30th-celebration-sylveon-ex-box": {
@@ -1825,7 +1825,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 34.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-11T10:45:53.208788+00:00"
     },
     "zatu-pokemon-tcg-30th-celebration-greninja-ex-tin": {
@@ -1839,7 +1839,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 39.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-11-18T14:55:32.031256+00:00"
     },
     "zatu-pokemon-tcg-30th-celebration-binder-collection": {
@@ -1853,7 +1853,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 69.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-10-28T15:30:50.796333+00:00"
     },
     "zatu-pokemon-tcg-30th-celebration-greninja-ex-box": {
@@ -1867,7 +1867,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 34.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-10-28T15:30:50.796333+00:00"
     },
     "zatu-pokemon-tcg-30th-celebration-tech-sticker-collection-exeggutor": {
@@ -1880,7 +1880,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 16.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "zatu-pokemon-tcg-30th-celebration-2-pack-blister": {
@@ -1894,7 +1894,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 22.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-11-18T15:10:57.393030+00:00"
     },
     "zatu-pokemon-tcg-mega-evolution-pitch-black-booster-box": {
@@ -1908,7 +1908,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 199.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-02T13:30:52.693489+00:00"
     },
     "zatu-pokemon-tcg-mega-evolution-pitch-black-booster-pack": {
@@ -1922,7 +1922,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 5.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-07T13:45:37.626262+00:00"
     },
     "zatu-pokemon-tcg-mega-evolution-pitch-black-booster-bundle": {
@@ -1936,7 +1936,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 39.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-11-04T13:25:29.106795+00:00"
     },
     "zatu-pokemon-tcg-mega-evolution-pitch-black-3-pack": {
@@ -1950,7 +1950,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 27.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-11-04T13:10:39.185760+00:00"
     },
     "zatu-pokemon-tcg-mega-greninja-ex-premium-collection": {
@@ -1964,7 +1964,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 59.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-11-19T15:25:31.027405+00:00"
     },
     "zatu-pokemon-tcg-mega-evolution-pitch-black-premium-checklane-gengar": {
@@ -1979,7 +1979,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 6.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-02T17:45:37.345528+00:00"
     },
     "zatu-pokemon-tcg-mega-evolution-pitch-black-premium-checklane-luxray": {
@@ -1993,7 +1993,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 6.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-02T14:01:10.446686+00:00"
     },
     "zatu-pokemon-tcg-30th-celebration-tech-sticker-collection-lucario": {
@@ -2006,7 +2006,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 16.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "totalcards-pokemon-30th-celebration-ditto-premium-collection-acrylic-display-card-frame": {
@@ -2017,10 +2017,10 @@
         "BUY_NOW": "2026-11-21T16:30:51.186110+00:00",
         "SCRAPER_ERROR": "2026-11-30T12:55:43.830972+00:00"
       },
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "consecutive_not_seen": 0,
       "last_price": 4.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-11-21T16:30:51.186110+00:00"
     },
     "totalcards-pokemon-30th-celebration-ditto-premium-collection-online-code-card": {
@@ -2031,10 +2031,10 @@
         "BUY_NOW": "2026-11-21T19:55:28.969542+00:00",
         "SCRAPER_ERROR": "2026-11-30T12:55:43.830972+00:00"
       },
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "consecutive_not_seen": 0,
       "last_price": 0.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-11-21T19:55:28.969542+00:00"
     },
     "totalcards-pokemon-30th-celebration-online-code-card": {
@@ -2045,10 +2045,10 @@
         "BUY_NOW": "2026-11-26T11:20:38.211104+00:00",
         "SCRAPER_ERROR": "2026-11-30T12:55:43.830972+00:00"
       },
-      "consecutive_errors": 0,
+      "consecutive_errors": 1,
       "consecutive_not_seen": 0,
       "last_price": 0.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-11-26T11:20:38.211104+00:00"
     },
     "zatu-pokemon-tcg-mega-evolution-flowing-fists-booster-box": {
@@ -2061,7 +2061,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 154.44,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "zatu-pokemon-tcg-mega-evolution-flowing-fists-booster-pack": {
@@ -2074,7 +2074,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 4.29,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "zatu-pokemon-tcg-mega-evolution-flowing-fists-premium-checklane-bastiodon": {
@@ -2087,7 +2087,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 6.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "zatu-pokemon-tcg-mega-evolution-flowing-fists-3-pack-wimpod": {
@@ -2100,7 +2100,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 13.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "zatu-pokemon-tcg-mega-evolution-flowing-fists-booster-bundle": {
@@ -2113,7 +2113,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 24.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "zatu-pokemon-tcg-mega-evolution-flowing-fists-premium-checklane-primarina": {
@@ -2126,7 +2126,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 6.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "tgc-30th-2pack": {
@@ -2139,7 +2139,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 18.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-11-27T10:05:31.784375+00:00"
     },
     "tgc-30th-tin-mew-alolan-exeggutor": {
@@ -2148,9 +2148,9 @@
       "last_change": "2026-11-27T10:05:31.784375+00:00",
       "last_alerts": {},
       "consecutive_errors": 0,
-      "consecutive_not_seen": 2045,
+      "consecutive_not_seen": 2046,
       "last_price": 17.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "tgc-30th-ditto-premium": {
@@ -2159,9 +2159,9 @@
       "last_change": "2026-11-27T10:05:31.784375+00:00",
       "last_alerts": {},
       "consecutive_errors": 0,
-      "consecutive_not_seen": 1147,
+      "consecutive_not_seen": 1148,
       "last_price": 49.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "tgc-30th-figure-mew": {
@@ -2170,9 +2170,9 @@
       "last_change": "2026-11-27T10:05:31.784375+00:00",
       "last_alerts": {},
       "consecutive_errors": 0,
-      "consecutive_not_seen": 1147,
+      "consecutive_not_seen": 1148,
       "last_price": 29.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "tgc-30th-figure-mewtwo": {
@@ -2181,9 +2181,9 @@
       "last_change": "2026-11-27T10:05:31.784375+00:00",
       "last_alerts": {},
       "consecutive_errors": 0,
-      "consecutive_not_seen": 1147,
+      "consecutive_not_seen": 1148,
       "last_price": 29.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "tgc-30th-bundle": {
@@ -2192,9 +2192,9 @@
       "last_change": "2026-11-27T10:05:31.784375+00:00",
       "last_alerts": {},
       "consecutive_errors": 0,
-      "consecutive_not_seen": 1147,
+      "consecutive_not_seen": 1148,
       "last_price": 29.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "tc-ff-etb": {
@@ -2205,7 +2205,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": null,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "tc-ff-box": {
@@ -2216,7 +2216,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": null,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "tc-ff-halfbox": {
@@ -2227,7 +2227,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": null,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "tc-ff-bundle": {
@@ -2238,7 +2238,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": null,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "tc-ff-pack": {
@@ -2249,7 +2249,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": null,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "tc-ff-3pack-wimpod": {
@@ -2260,7 +2260,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": null,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "tc-ff-checklane-tynamo": {
@@ -2271,7 +2271,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": null,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "tc-ff-premium-checklane-primarina": {
@@ -2282,7 +2282,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": null,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "tc-ff-premium-checklane-bastiodon": {
@@ -2293,7 +2293,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": null,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "tc-pokemon-day-2027": {
@@ -2304,7 +2304,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": null,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "tc-mega-forces-tin-darkrai": {
@@ -2315,7 +2315,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 26.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "tc-mega-forces-tin-dragonite": {
@@ -2326,7 +2326,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 26.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "tc-mega-forces-tin-zeraora": {
@@ -2337,7 +2337,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 26.95,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "mm-30th-upc-night": {
@@ -2348,7 +2348,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 179.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "mm-ff-etb": {
@@ -2359,7 +2359,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 49.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "mm-ff-box": {
@@ -2370,7 +2370,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 154.44,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "mm-ff-pack": {
@@ -2381,7 +2381,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 4.29,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "mm-ff-3pack-wimpod": {
@@ -2392,7 +2392,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 13.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "mm-ff-checklane-primarina": {
@@ -2403,7 +2403,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 6.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "mm-ff-checklane-bastiodon": {
@@ -2414,7 +2414,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 6.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "zatu-pokemon-tcg-valentine-s-box": {
@@ -2427,7 +2427,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 19.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "zatu-pokemon-tcg-pokemon-day-2026-collection": {
@@ -2440,7 +2440,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 39.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": null
     },
     "zatu-pokemon-tcg-booster-bundle-30th-celebration": {
@@ -2453,7 +2453,7 @@
       "consecutive_errors": 0,
       "consecutive_not_seen": 0,
       "last_price": 54.99,
-      "last_check": "2026-12-11T16:50:42.381335+00:00",
+      "last_check": "2026-12-11T16:55:43.891048+00:00",
       "last_buy_now": "2026-12-08T12:31:02.668886+00:00"
     }
   },
@@ -2740,7 +2740,7 @@
     }
   ],
   "started_at": "2026-10-24T08:28:03.207636+00:00",
-  "total_checks": 14066,
+  "total_checks": 14067,
   "discovered": {
     "totalcards-pokemon-30th-celebration-booster-pack": {
       "key": "totalcards-pokemon-30th-celebration-booster-pack",
